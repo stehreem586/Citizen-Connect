@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "262694835608",
+    "project_id": "citizen-connect-41daf",
+    "storage_bucket": "citizen-connect-41daf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:262694835608:android:6fc62c96904ccb5e52c7ed",
+        "android_client_info": {
+          "package_name": "com.example.last_try_flutterproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqCJaozbEliSZjUYfitJQdDuAlPJ3sGL4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
